@@ -9,6 +9,8 @@ On December 18, 2026, Will Barney of EnochGS.com sat down with Rich of RichDoesP
 
 The claims are specific enough to check, so I checked them. The full interview was transcribed, every core claim was pulled out in full, and each one was run against primary sources and reputable reporting in two independent fact-check passes. Here is what the record shows, claim by claim.
 
+**Watch the video:** [The Trap That Wasn't: Fact-Checking Will Barney's Election Claims](https://www.youtube.com/watch?v=BPHFL0mfFnQ) on YouTube. Every claim plays in full, then the verdict card.
+
 ## 1. DHS banned the voting machines, then reversed itself
 
 **The claim:** The day after a Trump press conference on corrupt elections, the Department of Homeland Security said all voting machines have foreign parts, fail the law, and cannot be used. Thirty days later DHS reversed itself in a public finding, with a billion dollars to help states comply. No state complied.
